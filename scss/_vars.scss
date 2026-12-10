@@ -1,0 +1,50 @@
+@font-face {
+    font-family: 'Inter 24pt';
+    src: url('../fonts/Inter24pt-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter 24pt';
+    src: url('../fonts/Inter24pt-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter 28pt';
+    src: url('../fonts/Inter24pt-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+$color-bg-surface: #FFFFFF;
+$color-bg-page:#EFF0E7;
+$color-bg-card:#EAE6DC;
+$color-bg-soft:#F5F3EE;
+$color-bg-accent:#55735F;
+
+$color-text-main:#2F3A32;
+$color-text-muted:#70796F;
+$color-text-subtle:#9CA39B;
+$color-text-light:#FAF9F4;
+$color-text-dark:#000000;
+$color-text-accent:#3F5647;
+
+
+$border-color:#DDD6C4;
+$border-color-book:#5C7A66;
+
+$button-color-book:#55735F;
+$button-color-learn:#E3DDC9;
+
+:root {
+    --font-family: 'Inter 24pt', Arial, sans-serif;
+
+    --container-size: 1440px;
+
+}

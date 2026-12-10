@@ -1,0 +1,143 @@
+@use '../vars' as vars;
+@use '../mixins/mixins' as mixin;
+
+@media screen and (max-width: 361px) {
+    :root {
+        --container-size: 340px;
+    }
+    
+    .header {
+        padding: 13px;
+    }
+
+    .hero {
+        padding: 0;
+
+        &__box {
+            padding: 120px 12px 96px;
+        }
+
+        &__title {
+            font-size: 36px;
+            padding-bottom: 8px;
+        }
+
+        &__description {
+            font-size: 18px;
+            
+        }
+        &__buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            gap: 8px;
+            width: 100%;
+        }
+        .button__learn,
+        .button__book {
+            height: 36px;
+        }
+    }
+
+    .about {
+        padding: 0;
+
+        &__box {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            padding: 48px 16px 24px;
+        }
+
+        &__img, &__img-tab {
+            display: none;
+        }
+        &__img-mob {
+            display: block;
+        }
+    }
+
+    .serv {
+        padding-inline: 12px;
+
+        &__title {
+            padding-top: 48px;
+            padding-bottom: 20px;
+        }
+
+        &__cards {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            padding-bottom: 48px;
+        }
+    }
+
+    .account {
+        @include mixin.equl-paddings(48px);
+        padding-inline: 8px;
+
+        &__inner {
+            padding: 64px 24px;
+        }
+
+        &__cards {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    .faq {
+        @include mixin.equl-paddings(48px);
+        padding-inline: 8px;
+
+        &__inner {
+            padding: 64px 24px;
+        }
+    }
+
+    .contact {
+        @include mixin.equl-paddings(48px);
+        padding-inline: 8px;
+
+        &__title {
+            font-size: 36px;
+            padding-top: 48px;
+        }
+
+        &__description {
+            font-size: 24px;
+            
+        }
+        .button__learn,
+        .button__book {
+            width: 100%;
+            max-width: 330px;
+            height: 40px;
+            box-sizing: border-box;
+        }
+        &__inf {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-top: 24px;
+                
+        }
+
+        &__phone,
+        &__tel,
+        &__address {
+            padding: 0px;
+
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

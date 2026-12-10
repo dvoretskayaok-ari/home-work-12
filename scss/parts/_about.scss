@@ -1,0 +1,70 @@
+@use '../vars' as vars;
+@use '../mixins/mixins' as mixin;
+
+.about {
+    background-color: vars.$color-bg-surface;
+    @include mixin.equl-paddings(95px);
+   
+    &__inner {
+        @include mixin.inner;
+        background-color: vars.$color-bg-soft;
+    }
+
+    &__box {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 484px));
+        gap: 48px;
+        padding: 64px;
+    }
+
+    &__img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    &__description {
+        max-width: 484px;
+    }
+
+    &__title {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0;
+        color: vars.$color-text-main;
+        letter-spacing: -2%;
+        padding-bottom: 8px;
+        line-height: 1.2;
+    }
+
+    &__me {
+        font-size: 20px;
+        font-weight: 400;
+        color: vars.$color-text-muted;
+        margin: 0;
+        padding-bottom: 25px;
+        line-height: 1.2;
+    }
+
+    &__info {
+        font-weight: 400;
+        color: vars.$color-text-main;
+        margin: 0;
+        padding-bottom: 25px;
+        line-height: 1.4;
+    
+        &:last-child { 
+            padding-bottom: 0; 
+        }
+    }
+    &__img-tab, &__img-mob {
+        display: none;
+    }
+}
+
+
+
+
+
+

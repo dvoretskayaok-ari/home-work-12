@@ -1,0 +1,48 @@
+@use '../vars' as vars;
+@use '../mixins/mixins' as mixin;
+
+.contact {
+    @include mixin.equl-paddings(95px);
+    background-color: vars.$color-bg-accent;
+    color: vars.$color-text-light;
+    text-align: center;
+    
+    &__inner {
+        @include mixin.inner;
+        padding: 64px;
+        margin: 0;
+    }
+        
+    &__title {
+        font-size: 72px;
+        font-weight: 700;
+        letter-spacing: -3%;
+        line-height: 1.2;
+        margin: 0;
+        padding-top: 160px;
+    }
+
+    &__description {
+        font-size: 32px;
+        font-weight: 400;
+        line-height: 1.2;
+        margin: 0;
+        padding-top: 8px;
+        padding-bottom: 185px;
+    }
+
+    &__inf {
+        display: flex;
+        justify-content: center;
+        font-weight: 400;
+        line-height: 1.4;
+    }
+
+    &__phone,
+    &__tel,
+    &__address {
+        margin: 0;
+        padding-top: 24px;
+        padding-bottom: 96px;
+    }
+}

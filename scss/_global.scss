@@ -1,0 +1,12 @@
+@use 'vars' as vars;
+
+body {
+    font-family: var(--font-family);
+    background-color: vars.$color-bg-soft;
+    font-size: 16px;
+}
+
+.container {
+    box-sizing: border-box;
+    padding: 0 max(20px, calc((100% - var(--container-size)) / 2));
+}

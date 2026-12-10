@@ -1,0 +1,1184 @@
+@charset "UTF-8";
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+/* Document
+   ========================================================================== */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+  margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+  display: block;
+}
+
+/**
+ * Correct the font size and margin on `h1` elements within `section` and
+ * `article` contexts in Chrome, Firefox, and Safari.
+ */
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Grouping content
+   ========================================================================== */
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Text-level semantics
+   ========================================================================== */
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+  background-color: transparent;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Embedded content
+   ========================================================================== */
+/**
+ * Remove the border on images inside links in IE 10.
+ */
+img {
+  border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+/**
+ * 1. Change the font styles in all browsers.
+ * 2. Remove the margin in Firefox and Safari.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Show the overflow in IE.
+ * 1. Show the overflow in Edge.
+ */
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * 1. Remove the inheritance of text transform in Firefox.
+ */
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * Correct the inability to style clickable types in iOS and Safari.
+ */
+button,
+[type=button],
+[type=reset],
+[type=submit] {
+  -webkit-appearance: button;
+}
+
+/**
+ * Remove the inner border and padding in Firefox.
+ */
+button::-moz-focus-inner,
+[type=button]::-moz-focus-inner,
+[type=reset]::-moz-focus-inner,
+[type=submit]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Restore the focus styles unset by the previous rule.
+ */
+button:-moz-focusring,
+[type=button]:-moz-focusring,
+[type=reset]:-moz-focusring,
+[type=submit]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Correct the padding in Firefox.
+ */
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Correct the text wrapping in Edge and IE.
+ * 2. Correct the color inheritance from `fieldset` elements in IE.
+ * 3. Remove the padding so developers are not caught out when they zero out
+ *    `fieldset` elements in all browsers.
+ */
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Add the correct box sizing in IE 10.
+ * 2. Remove the padding in IE 10.
+ */
+[type=checkbox],
+[type=radio] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Correct the odd appearance in Chrome and Safari.
+ * 2. Correct the outline style in Safari.
+ */
+[type=search] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Change font properties to `inherit` in Safari.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+/**
+ * Add the correct display in IE 10+.
+ */
+template {
+  display: none;
+}
+
+/**
+ * Add the correct display in IE 10.
+ */
+[hidden] {
+  display: none;
+}
+
+@font-face {
+  font-family: "Inter 24pt";
+  src: url("../fonts/Inter24pt-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter 24pt";
+  src: url("../fonts/Inter24pt-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter 28pt";
+  src: url("../fonts/Inter24pt-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --font-family: 'Inter 24pt', Arial, sans-serif;
+  --container-size: 1440px;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: #F5F3EE;
+  font-size: 16px;
+}
+
+.container {
+  box-sizing: border-box;
+  padding: 0 max(20px, (100% - var(--container-size)) / 2);
+}
+
+.button__book,
+.button__learn {
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.5s ease 0.3s;
+}
+.button__book:active,
+.button__learn:active {
+  transform: translateY(2px);
+}
+
+.button__book {
+  background-color: #55735F;
+  color: #FAF9F4;
+  border: 1px solid #5C7A66;
+}
+.button__book:hover, .button__book:focus-visible {
+  background-color: #3F5647;
+}
+.button__book::after {
+  content: "  на консультацію";
+}
+
+.button__learn {
+  background-color: #E3DDC9;
+  color: #2F3A32;
+  border: 1px solid #70796F;
+}
+.button__learn:hover, .button__learn:focus-visible {
+  background-color: #9CA39B;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 0px;
+  height: 0px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding-top: 35px;
+  padding-bottom: 35px;
+  background-color: #FFFFFF;
+}
+.header__logo {
+  color: #2F3A32;
+  font-weight: 600;
+  margin: 0;
+}
+.header__list {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  gap: 16px;
+}
+.header__link {
+  color: #70796F;
+  text-decoration: none;
+}
+.header__link:after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 5px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+.header__link:hover, .header__link:focus-visible {
+  outline: 2px solid #3F5647;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.header__link:hover.header__link:after,
+.header__link:focus.header__link:after {
+  transform: scaleX(1);
+}
+
+.header__link.header__link--active {
+  font-weight: 600;
+  color: #3F5647;
+}
+
+.menu__toggle {
+  display: none;
+}
+
+.hero {
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+.hero__inner {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #EFF0E7;
+}
+.hero__box {
+  background-color: #EAE6DC;
+  text-align: center;
+  padding: 160px 25px;
+}
+.hero__content {
+  padding-bottom: 32px;
+}
+.hero__title {
+  font-size: 72px;
+  font-weight: 700;
+  color: #2F3A32;
+  letter-spacing: -3%;
+  line-height: 1.2;
+  margin: 0;
+}
+.hero__description {
+  font-size: 32px;
+  font-weight: 400;
+  color: #70796F;
+  margin: 0;
+  line-height: 1.2;
+}
+.hero__buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.about {
+  background-color: #FFFFFF;
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+.about__inner {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #F5F3EE;
+}
+.about__box {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 484px));
+  gap: 48px;
+  padding: 64px;
+}
+.about__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.about__description {
+  max-width: 484px;
+}
+.about__title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+  color: #2F3A32;
+  letter-spacing: -2%;
+  padding-bottom: 8px;
+  line-height: 1.2;
+}
+.about__me {
+  font-size: 20px;
+  font-weight: 400;
+  color: #70796F;
+  margin: 0;
+  padding-bottom: 25px;
+  line-height: 1.2;
+}
+.about__info {
+  font-weight: 400;
+  color: #2F3A32;
+  margin: 0;
+  padding-bottom: 25px;
+  line-height: 1.4;
+}
+.about__info:last-child {
+  padding-bottom: 0;
+}
+.about__img-tab, .about__img-mob {
+  display: none;
+}
+
+.serv {
+  background-color: #FFFFFF;
+}
+.serv__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -2%;
+  line-height: 1.2;
+  color: #2F3A32;
+  text-align: center;
+  padding-top: 95px;
+  padding-bottom: 32px;
+}
+.serv__cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding-bottom: 95px;
+}
+.serv__cards-item {
+  background-color: #F5F3EE;
+  padding: 24px;
+  border-radius: 1px;
+  border: 1px solid #DDD6C4;
+}
+.serv__cards-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2F3A32;
+  letter-spacing: -2%;
+  margin: 0;
+  padding-top: 24px;
+  padding-bottom: 8px;
+  line-height: 1.2;
+}
+.serv__cards-description {
+  font-weight: 400;
+  color: #70796F;
+  margin: 0;
+  padding-bottom: 16px;
+  line-height: 1.4;
+}
+
+.account {
+  background-color: #FFFFFF;
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+.account__inner {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #F5F3EE;
+  padding: 64px;
+}
+.account__title {
+  color: #2F3A32;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -2%;
+  margin: 0;
+  padding-bottom: 8px;
+}
+.account__subtitle {
+  color: #70796F;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+  padding-bottom: 48px;
+}
+.account__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.account__cards-items {
+  border: 1px solid #DDD6C4;
+  border-radius: 8px;
+  padding: 24px;
+}
+.account__cards-description {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -2%;
+  padding-bottom: 24px;
+  color: #2F3A32;
+}
+.account__cards-client {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.account__cards-clientdata {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #70796F;
+}
+.account__cards-clientserv {
+  margin: 0;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.faq {
+  background-color: #FFFFFF;
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+.faq__inner {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #F5F3EE;
+  padding: 64px;
+}
+.faq__title {
+  color: #2F3A32;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -2%;
+  margin: 0;
+  text-align: center;
+  padding-bottom: 8px;
+}
+.faq__subtitle {
+  color: #70796F;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+  text-align: center;
+  padding-bottom: 48px;
+}
+.faq__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 640px;
+  width: 100%;
+  margin: 0 auto;
+}
+.faq__item {
+  padding: 16px;
+  background-color: #EAE6DC;
+  border-radius: 8px;
+  border: 1px solid #DDD6C4;
+  transition: background-color 0.5s ease;
+}
+.faq__item[open] {
+  background-color: #F5F3EE;
+}
+.faq__item[open] .faq__question::after {
+  transform: rotate(180deg);
+}
+.faq__question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  cursor: pointer;
+  color: #2F3A32;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.faq__question::after {
+  content: "⌄";
+  font-size: 24px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+.faq__answer {
+  padding-top: 8px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0;
+  color: #2F3A32;
+}
+
+.contact {
+  padding-top: 95px;
+  padding-bottom: 95px;
+  background-color: #55735F;
+  color: #FAF9F4;
+  text-align: center;
+}
+.contact__inner {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 64px;
+  margin: 0;
+}
+.contact__title {
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: -3%;
+  line-height: 1.2;
+  margin: 0;
+  padding-top: 160px;
+}
+.contact__description {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+  padding-top: 8px;
+  padding-bottom: 185px;
+}
+.contact__inf {
+  display: flex;
+  justify-content: center;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.contact__phone, .contact__tel, .contact__address {
+  margin: 0;
+  padding-top: 24px;
+  padding-bottom: 96px;
+}
+
+.footer__content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 32px 32px;
+  min-height: 400px;
+}
+
+.footer__logo {
+  font-weight: 600;
+  line-height: 1.4;
+  color: #000000;
+  margin: 0;
+  padding-bottom: 24px;
+}
+
+.footer__social {
+  display: flex;
+  gap: 16px;
+}
+
+.footer__sitemap-title {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #2F3A32;
+  padding-bottom: 20px;
+}
+
+.footer__sitemap-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__sitemap-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #2F3A32;
+  font-weight: 400;
+  line-height: 1.4;
+  padding-bottom: 12px;
+}
+.footer__sitemap-link:after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+.footer__sitemap-link:hover, .footer__sitemap-link:focus-visible {
+  outline: 2px solid #3F5647;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.footer__sitemap-link:hover.footer__sitemap-link:after {
+  transform: scaleX(1);
+}
+
+@media screen and (max-width: 769px) {
+  :root {
+    --container-size: 600px;
+  }
+  .header {
+    position: relative;
+    flex-wrap: wrap;
+    gap: 16px;
+    z-index: 3;
+    padding: 16px;
+  }
+  .header__logo {
+    order: 1;
+  }
+  .header__nav {
+    order: 2;
+    margin-left: auto;
+  }
+  .header__list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px 0;
+    background-color: #FFFFFF;
+    z-index: 2;
+    visibility: hidden;
+  }
+  .button__book {
+    order: 3;
+  }
+  .button__book::after {
+    content: none;
+  }
+  .menu__toggle {
+    position: relative;
+    display: block;
+    cursor: pointer;
+    z-index: 1;
+    width: 30px;
+    height: 20px;
+  }
+  .menu__toggle span {
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 3px;
+    left: 0;
+    background-color: #2F3A32;
+  }
+  .menu__toggle span:nth-child(1) {
+    top: 0;
+  }
+  .menu__toggle span:nth-child(2) {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .menu__toggle span:nth-child(3) {
+    top: 100%;
+    transform: translateY(-100%);
+  }
+  .header #nav-toggle:checked ~ .header__list {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .header #nav-toggle:checked ~ .menu__toggle span:nth-child(1) {
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+  }
+  .header #nav-toggle:checked ~ .menu__toggle span:nth-child(2) {
+    display: none;
+  }
+  .header #nav-toggle:checked ~ .menu__toggle span:nth-child(3) {
+    top: 50%;
+    transform: translateY(-50%) rotate(-45deg);
+  }
+  .hero {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    padding-inline: 16px;
+  }
+  .hero__box {
+    padding: 96px 16px;
+  }
+  .hero__content {
+    padding-bottom: 40px;
+  }
+  .hero__title {
+    font-size: 48px;
+    letter-spacing: -2%;
+  }
+  .hero__description {
+    font-size: 32px;
+  }
+  .hero__buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+  }
+  .hero .button__learn,
+  .hero .button__book {
+    width: 100%;
+    max-width: 300px;
+    height: 46px;
+    box-sizing: border-box;
+  }
+  .about {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    padding-inline: 16px;
+  }
+  .about__box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+  .about__img {
+    display: none;
+  }
+  .about__img-tab {
+    display: block;
+  }
+  .about__description {
+    max-width: 100%;
+    width: 100%;
+  }
+  .serv {
+    padding-inline: 16px;
+  }
+  .serv__title {
+    padding-top: 64px;
+    padding-bottom: 24px;
+  }
+  .serv__cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-bottom: 64px;
+  }
+  .account {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    padding-inline: 16px;
+  }
+  .account__inner {
+    padding: 24px;
+  }
+  .account__cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .account__cards > :nth-child(3) {
+    grid-column: span 2;
+  }
+  .faq {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    padding-inline: 16px;
+  }
+  .faq__inner {
+    padding: 24px;
+  }
+  .faq__subtitle {
+    padding-bottom: 24px;
+  }
+  .contact {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-inline: 16px;
+  }
+  .contact__inner {
+    padding: 24px;
+  }
+  .contact__title {
+    font-size: 48px;
+    letter-spacing: -2%;
+    padding-top: 64px;
+  }
+  .contact__description {
+    padding-bottom: 64px;
+  }
+  .contact__phone, .contact__tel, .contact__address {
+    padding-bottom: 0px;
+  }
+  .footer {
+    padding: 32px;
+  }
+  .footer__content {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline;
+    padding: 32px 32px;
+  }
+  .footer__inner {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 64px;
+  }
+  .footer__logo {
+    padding-bottom: 0px;
+  }
+  .footer__sitemap {
+    padding-bottom: 24px;
+    max-width: 100%;
+    width: 100%;
+  }
+  .footer__sitemap-title {
+    font-weight: 700;
+    padding-bottom: 12px;
+  }
+  .footer__sitemap-link {
+    padding-bottom: 8px;
+  }
+  .footer__sitemap-item:last-child .footer__sitemap-link {
+    padding: 0;
+  }
+  .footer__sitemap:last-child {
+    padding: 0;
+  }
+}
+@media screen and (max-width: 361px) {
+  :root {
+    --container-size: 340px;
+  }
+  .header {
+    padding: 13px;
+  }
+  .hero {
+    padding: 0;
+  }
+  .hero__box {
+    padding: 120px 12px 96px;
+  }
+  .hero__title {
+    font-size: 36px;
+    padding-bottom: 8px;
+  }
+  .hero__description {
+    font-size: 18px;
+  }
+  .hero__buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+  }
+  .hero .button__learn,
+  .hero .button__book {
+    height: 36px;
+  }
+  .about {
+    padding: 0;
+  }
+  .about__box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 48px 16px 24px;
+  }
+  .about__img, .about__img-tab {
+    display: none;
+  }
+  .about__img-mob {
+    display: block;
+  }
+  .serv {
+    padding-inline: 12px;
+  }
+  .serv__title {
+    padding-top: 48px;
+    padding-bottom: 20px;
+  }
+  .serv__cards {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    padding-bottom: 48px;
+  }
+  .account {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    padding-inline: 8px;
+  }
+  .account__inner {
+    padding: 64px 24px;
+  }
+  .account__cards {
+    display: flex;
+    flex-direction: column;
+  }
+  .faq {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    padding-inline: 8px;
+  }
+  .faq__inner {
+    padding: 64px 24px;
+  }
+  .contact {
+    padding-top: 48px;
+    padding-bottom: 48px;
+    padding-inline: 8px;
+  }
+  .contact__title {
+    font-size: 36px;
+    padding-top: 48px;
+  }
+  .contact__description {
+    font-size: 24px;
+  }
+  .contact .button__learn,
+  .contact .button__book {
+    width: 100%;
+    max-width: 330px;
+    height: 40px;
+    box-sizing: border-box;
+  }
+  .contact__inf {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top: 24px;
+  }
+  .contact__phone, .contact__tel, .contact__address {
+    padding: 0px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}/*# sourceMappingURL=style.css.map */

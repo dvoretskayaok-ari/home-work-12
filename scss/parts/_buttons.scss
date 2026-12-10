@@ -1,0 +1,39 @@
+@use '../vars' as vars;
+@use '../mixins/mixins' as mixin;
+
+.button__book,
+.button__learn {
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.5s ease 0.3s;
+
+    &:active {
+        transform: translateY(2px);
+    }
+}
+
+.button__book {
+    background-color: vars.$button-color-book;
+    color: vars.$color-text-light;
+    border: 1px solid vars.$border-color-book;
+
+    &:hover,
+    &:focus-visible {
+        background-color: vars.$color-text-accent;
+    }
+    &::after { 
+        content: "  на консультацію"; 
+    } 
+}
+
+.button__learn {
+    background-color: vars.$button-color-learn;
+    color: vars.$color-text-main;
+    border: 1px solid vars.$color-text-muted;
+
+    &:hover,
+    &:focus-visible {
+        background-color: vars.$color-text-subtle;
+    }
+}

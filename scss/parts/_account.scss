@@ -1,0 +1,72 @@
+@use '../vars' as vars;
+@use '../mixins/mixins' as mixin;
+
+.account {
+    background-color: vars.$color-bg-surface;
+    @include mixin.equl-paddings(95px);
+
+    &__inner {
+        @include mixin.inner;
+        background-color: vars.$color-bg-soft;
+        padding: 64px;
+    }
+
+    &__title {
+        color: vars.$color-text-main;
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: -2%;
+        margin: 0;
+        padding-bottom: 8px;
+    }
+
+    &__subtitle {
+        color: vars.$color-text-muted;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 1.2;
+        margin: 0;
+        padding-bottom: 48px;
+    }
+
+    &__cards {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+
+        &-items {
+            border: 1px solid vars.$border-color;
+            border-radius: 8px;
+            padding: 24px;
+        }
+
+        &-description {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 1.2;
+            letter-spacing: -2%;
+            padding-bottom: 24px;
+            color: vars.$color-text-main;
+        }
+
+        &-client {
+            @include mixin.flex;
+            gap: 28px;
+        }
+
+        &-clientdata {
+            margin: 0;
+            font-weight: 600;
+            line-height: 1.4;
+            color: vars.$color-text-muted;
+        }
+
+        &-clientserv {
+            margin: 0;
+            font-weight: 400;
+            line-height: 1.4;
+        }
+    }
+}

@@ -1,0 +1,68 @@
+@use '../vars' as vars;
+@use '../mixins/mixins' as mixin;
+
+.footer__content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    @include mixin.inner;
+    padding: 32px 32px;
+    min-height: 400px;
+}
+
+.footer__logo {
+    font-weight: 600;
+    line-height: 1.4;
+    color: vars.$color-text-dark;
+    margin: 0;
+    padding-bottom: 24px;
+}
+
+.footer__social {
+    display: flex;
+    gap: 16px;
+}
+
+.footer__sitemap-title {
+    margin: 0;
+    font-weight: 600;
+    line-height: 1.4;
+    color: vars.$color-text-main;
+    padding-bottom: 20px;
+}
+
+.footer__sitemap-list {
+    list-style: none;
+    @include mixin.no-spacing;
+}
+
+.footer__sitemap-link {
+    display: inline-block;
+    text-decoration: none;
+    color: vars.$color-text-main;
+    font-weight: 400;
+    line-height: 1.4;
+    padding-bottom: 12px;
+
+    &:after {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 2px;
+        background-color: currentColor;
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+    }
+
+    &:hover,
+    &:focus-visible {
+        outline: 2px solid vars.$color-text-accent;
+        outline-offset: 2px;
+        border-radius: 2px;
+    }
+}
+
+.footer__sitemap-link:hover.footer__sitemap-link:after {
+    transform: scaleX(1);
+}

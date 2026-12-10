@@ -1,0 +1,45 @@
+@use '../vars' as vars;
+@use '../mixins/mixins' as mixin;
+
+.hero {
+    @include mixin.equl-paddings(95px);
+    
+    &__inner {
+        @include mixin.inner;
+        background-color: vars.$color-bg-page;
+    }
+
+    &__box {
+        background-color: vars.$color-bg-card;
+        text-align: center;
+        padding: 160px 25px;
+    }
+
+    &__content {
+        padding-bottom: 32px;
+    }
+
+    &__title {
+        font-size: 72px;
+        font-weight: 700;
+        color: vars.$color-text-main;
+        letter-spacing: -3%;
+        line-height: 1.2;
+        margin: 0;
+    }
+
+    &__description {
+        font-size: 32px;
+        font-weight: 400;
+        color: vars.$color-text-muted;
+        margin: 0;
+        line-height: 1.2;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+    }
+
+}
