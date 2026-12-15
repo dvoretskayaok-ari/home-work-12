@@ -7,8 +7,13 @@
     }
     
     .header {
-        padding: 13px;
+        padding: 12px;
+        gap: 8px;
     }
+    .header .button__book {
+        padding: 8px 10px;
+    }
+
 
     .hero {
         padding: 0;
@@ -54,6 +59,9 @@
         }
         &__img-mob {
             display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
         }
     }
 
@@ -83,6 +91,21 @@
         &__cards {
             display: flex;
             flex-direction: column;
+        
+            &-client {
+                display: flex;
+                align-items: center;
+                gap: 14px;
+            }
+
+            &-clientimg {
+                flex-shrink: 0;
+                max-width: 100%;
+                height: auto;
+            }
+            &-clientinf {
+                min-width: 0;
+            }
         }
     }
 
